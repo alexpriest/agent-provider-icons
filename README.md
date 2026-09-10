@@ -1,6 +1,14 @@
-# Agent Provider Icons
+# agent-provider-icons
 
-Real OpenAI, Anthropic, and Gemini marks in terminal window and tab titles.
+A three-glyph font that puts the real OpenAI, Anthropic, and Gemini marks into terminal window and tab titles.
+
+## Status
+
+Shipped — a three-glyph font plus a few shell helpers, built for Ghostty.
+
+## License
+
+MIT
 
 This is a tiny three-glyph font plus a few shell helpers. It was made for
 [Ghostty](https://ghostty.org/), whose `window-title-font-family` setting can
